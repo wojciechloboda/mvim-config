@@ -1,0 +1,6 @@
+.DS_Store
+*.swp
+*.swo
+plugin/packer_compiled.lua
+lazy-lock.json
+
